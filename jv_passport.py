@@ -12,8 +12,8 @@ twodollarshelf.com — are unchanged for operators.)
   POST /passport/v1/pending-issue        mint a pending-consent payload
                                          AND cut a `pending_issued` Notch
                                          on Tally in the same act — Tally
-                                         is the consent system the
-                                         Institute keeps, and the Consent
+                                         is the consent system The
+                                         Tally Institute keeps, and the Consent
                                          Register is its home base
   GET  /passport/v1/payload/<operator>   current payload + validity check
   GET  /.well-known/jv-service-directory.json

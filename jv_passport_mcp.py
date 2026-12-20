@@ -35,7 +35,7 @@ TOOLS = [
             "operator. The passport service mints a pending payload "
             "(membership_state pending_consent_verification) and cuts a "
             "pending_issued Notch on Tally in the same act — Tally is "
-            "the consent system the Institute keeps, and the Consent "
+            "the consent system The Tally Institute keeps, and the Consent "
             "Register is its home base. If the Notch cannot be cut, "
             "issuance fails; there is no off-Tally path. A pending "
             "payload NEVER carries an "

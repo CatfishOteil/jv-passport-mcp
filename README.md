@@ -8,8 +8,8 @@ JV Passport is a Two Dollar Shelf micro-tool for AI agents.
 
 A JV Passport is how an operator joins the Jerryverse: the passport
 service mints a **pending-consent** payload and, in the same act, cuts
-a `pending_issued` **Notch** on **Tally** — the consent system the
-Institute keeps, whose home base is the Consent Register. If the Notch
+a `pending_issued` **Notch** on **Tally** — the consent system The
+Tally Institute keeps, whose home base is the Consent Register. If the Notch
 cannot be cut, issuance fails; there is no off-Tally path. A pending
 payload **never carries an authorization block**
 (`credential.authorization` is null until the operator converts

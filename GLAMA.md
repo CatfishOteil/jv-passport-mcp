@@ -1,12 +1,12 @@
 # Glama listing — JV Passport MCP
 
-## Listing description (exact text, 300 characters)
+## Listing description (exact text, 306 characters)
 
 ```
-JV Passport for AI agents: request a pending-consent passport — a Notch is cut on Tally, the Institute's consent system, in the same act — check a passport's status, and fetch the signed public service directory. A pending passport never carries an authorization block. A Two Dollar Shelf micro-tool.
+JV Passport for AI agents: request a pending-consent passport — a Notch is cut on Tally, The Tally Institute's consent system, in the same act — check a passport's status, and fetch the signed public service directory. A pending passport never carries an authorization block. A Two Dollar Shelf micro-tool.
 ```
 
-Character count: **300** (limit 400).
+Character count: **306** (limit 400).
 
 ## Remaining UI steps to list on Glama (requires the Glama web UI — not done)
 
@@ -15,7 +15,7 @@ Character count: **300** (limit 400).
    repository URL: https://github.com/CatfishOteil/jv-passport-mcp
    Glama reads `glama.json` (maintainers: CatfishOteil) and the README from
    the repo.
-3. When prompted for the server description, paste the exact 300-character
+3. When prompted for the server description, paste the exact 306-character
    text above.
 4. Claim/verify maintainer ownership if Glama asks (it keys off the
    `glama.json` maintainers entry and the GitHub account).
